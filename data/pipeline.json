@@ -6,7 +6,7 @@
   "interview_request_events": 7,
   "distinct_positions_interviewed": 4,
   "completed_interview_meetings": 5,
-  "offers_extended": 1,
+  "offers_extended": 2,
   "zombie_threshold_business_days": 10,
   "resume_experiment": {
     "pretty_executive_blue": {
@@ -317,20 +317,32 @@
     ]
   },
   "career_offers_extended": 0,
-  "side_gig_offers_extended": 1,
+  "side_gig_offers_extended": 2,
   "status_updates_as_of": "2026-10-23",
   "offer_history": [
     {
       "company": "micro1",
       "title": "AI Training Expert",
-      "status": "Offer received - contract signing pending",
+      "status": "Selected / contract accepted; paid work confirmed by Amber",
       "hourly_rate_usd": 90,
       "recorded_at": "2026-09-16",
       "offer_date": null,
-      "acceptance_confirmed": false,
-      "contract_signing_confirmed": false,
+      "acceptance_confirmed": true,
+      "contract_signing_confirmed": true,
       "source": "User-provided employer email from Brandon, micro1 Talent Operations.",
-      "application_mapping": "Original application not identified; do not assign this offer to a specific one of the ten micro1 applications or count a new application."
+      "application_mapping": "Original application not identified; do not assign this offer to a specific one of the ten micro1 applications or count a new application.",
+      "status_confirmed_as_of": "2026-12-11",
+      "confirmation_note": "Amber confirmed selection and subsequent paid work; exact signing date not established."
+    },
+    {
+      "company": "micro1",
+      "title": "AI Power User",
+      "status": "Selected / active contract project",
+      "recorded_at": "2026-12-11",
+      "offer_date": null,
+      "acceptance_confirmed": true,
+      "source": "Amber's confirmation on December 11, 2026; exact selection date not established.",
+      "application_mapping": "Two similarly named listings had different outcomes; do not count an extra selection or rejection without a verified submitted interview."
     }
   ],
   "assessment_history": [
@@ -382,5 +394,29 @@
       "date": "2026-10-23",
       "evidence": "David Weaver email: role is on hold for the time being; may reopen next year."
     }
-  ]
+  ],
+  "micro1_interview_history": {
+    "as_of": "2026-12-11",
+    "source": "Amber's account of the three recorded interview attempts; recordings not independently reviewed for this update.",
+    "interview_attempts": 3,
+    "completed_and_submitted": 2,
+    "selected": 2,
+    "not_submitted": 1,
+    "selection_rate_among_submitted": "2/2 (100%; small sample)",
+    "entries": [
+      {
+        "title": "Initial AI Training Expert project",
+        "status": "Completed and submitted; selected; paid work confirmed"
+      },
+      {
+        "title": "AI Power User",
+        "status": "Completed and submitted; selected; active project confirmed"
+      },
+      {
+        "title": "Japanese-language opportunity",
+        "status": "Interview attempted but not saved/submitted; not a post-interview rejection"
+      }
+    ],
+    "note": "Separate from corporate job-search funnel. Other opportunities not counted as completed interviews or applications without confirmation. No confidential project or client details recorded."
+  }
 }
